@@ -8,6 +8,9 @@ export default defineConfig({
   description: "记录走向梦想的旅程",
   lang: "zh-CN",
   base: '/',
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+  ],
   sitemap: {
     hostname: 'https://godream.show'
   },
