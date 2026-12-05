@@ -10,7 +10,7 @@ const visibleLinks = computed<HeaderLink[]>(() =>
 )
 
 function iconSource(icon: string, provider: HeaderLink['iconProvider'] = 'simple-icons') {
-  if (provider === 'iconify') return `https://api.iconify.design/${icon}.svg`
+  if (provider === 'iconify') return `https://api.iconify.design/${icon.replace(':', '/')}.svg`
 
   return `https://cdn.simpleicons.org/${icon}`
 }
@@ -122,7 +122,7 @@ async function copyMediaName(label: string, value?: string) {
   filter: invert(1);
 }
 
-:global(.dark .social-dock__item--material-symbols\:news .social-dock__icon) {
+:global(.dark .social-dock__item--material-symbols\:newspaper .social-dock__icon) {
   filter: invert(1);
 }
 

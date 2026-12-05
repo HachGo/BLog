@@ -69,7 +69,7 @@ export const personalNewsLink: HeaderLink = {
   label: '个人新闻站',
   handle: 'hachgo.github.io/news_auto',
   description: '每日 AI 与国际资讯',
-  icon: 'material-symbols:news',
+  icon: 'material-symbols:newspaper',
   iconProvider: 'iconify',
   href: 'https://hachgo.github.io/news_auto/',
 }
