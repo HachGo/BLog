@@ -52,7 +52,7 @@ export const projects: Project[] = [
     category: 'AI 应用',
     kind: '资讯站',
     description: '每天 06:00 自动抓取 AI、国际、市场与深度阅读，生成中英双语简报。',
-    tags: ['Python', 'Hugo', 'DeepSeek', 'GitHub Actions'],
+    tags: ['Python', 'Hugo', 'Gemini', 'GitHub Actions'],
     status: 'live',
     statusNote: '每日更新',
     year: 2026,
